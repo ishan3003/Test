@@ -7,5 +7,6 @@ spec:
   lifecycle: ''
   members: []
 metadata:
+  description: Test Team GitX desc
   tags:
   - team
