@@ -4,7 +4,7 @@ type: team
 identifier: Test_Team_GitX
 name: Test Team GitX
 spec:
-  lifecycle: ''
+  lifecycle: experimental
   members: []
 metadata:
   description: Test Team GitX desc
